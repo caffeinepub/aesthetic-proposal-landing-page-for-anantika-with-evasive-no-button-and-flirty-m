@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Proposal website for Anantika with an aesthetic dark/purplish love theme featuring hearts; includes Yes/No interaction where the No button evades clicks and cycles through flirty messages.",
+  "architectural_notes": [
+    "Mobile-first responsive layout; constrain evasive button movement within viewport bounds.",
+    "Success ('Yes') state should include lightweight celebratory particle animation (confetti + hearts) with performance/accessibility considerations (e.g., reduced motion).",
+    "Deployment/domain name should be set to “JustForYouAnandika” (supersedes prior “ThisIsForYouAnandika”)."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-proposal-landing-experience-addressed-to-anantika-spelled-exactly-as-a-n-a-n-d-i-k-a-with-a-dark-aesthetic-purplish-vibe-and-a-hearts-only-romantic-theme-no-flowers",
+      "title": "Create a single-page proposal landing experience addressed to “Anantika” (spelled exactly as: A-N-A-N-D-I-K-A) with a dark, aesthetic, purplish vibe and a hearts-only romantic theme (no flowers).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-two-clear-call-to-action-buttons-yes-and-no-clicking-tapping-yes-should-transition-to-a-success-state-e-g-a-dedicated-section-or-modal-that-confirms-acceptance-with-a-short-romantic-message",
+      "title": "Add two clear call-to-action buttons: “Yes” and “No”. Clicking/tapping “Yes” should transition to a success state (e.g., a dedicated section or modal) that confirms acceptance with a short romantic message.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-evasive-no-button-behavior-optimized-for-mobile-every-time-the-user-attempts-to-click-tap-no-the-button-should-move-to-a-new-random-position-that-stays-fully-within-the-visible-viewport-container-no-clipping-off-screen",
+      "title": "Implement evasive “No” button behavior optimized for mobile: every time the user attempts to click/tap “No”, the button should move to a new random position that stays fully within the visible viewport/container (no clipping off-screen).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-each-time-the-user-attempts-to-click-tap-no-display-a-flirty-message-in-english-cycling-through-4-5-distinct-messages-in-order-then-optionally-looping-messages-must-be-written-to-match-the-playful-tone-e-g-similar-to-i-can-t-let-you-leave-like-that-while-staying-tasteful-and-aesthetic",
+      "title": "Each time the user attempts to click/tap “No”, display a flirty message (in English) cycling through 4–5 distinct messages, in order, then optionally looping. Messages must be written to match the playful tone (e.g., similar to “I can’t let you leave like that.”) while staying tasteful and aesthetic.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-hearts-only-animated-or-decorative-background-layer-e-g-subtle-floating-hearts-heart-bokeh-that-preserves-readability-and-performance-ensure-the-ui-remains-accessible-sufficient-contrast-readable-text-and-motion-is-subtle-no-distracting-flashy-animation",
+      "title": "Add a hearts-only animated or decorative background layer (e.g., subtle floating hearts / heart bokeh) that preserves readability and performance; ensure the UI remains accessible (sufficient contrast, readable text) and motion is subtle (no distracting/flashy animation).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-for-the-hearts-dark-purple-theme-under-frontend-public-assets-generated-and-use-them-in-the-ui-no-backend-image-serving",
+      "title": "Add generated static image assets for the hearts/dark-purple theme under frontend/public/assets/generated and use them in the UI (no backend image serving).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-clicks-taps-the-yes-button-i-e-when-the-acceptance-modal-opens-trigger-a-celebratory-overlay-animation-that-includes-1-confetti-and-2-heart-particles-falling-into-view-from-the-top-and-also-entering-from-the-left-right-sides-then-automatically-stops-cleans-up-after-a-short-duration",
+      "title": "When the user clicks/taps the “Yes” button (i.e., when the acceptance modal opens), trigger a celebratory overlay animation that includes (1) confetti and (2) heart particles falling into view from the top and also entering from the left/right sides, then automatically stops/cleans up after a short duration.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-bottommost-footer-attribution-line-that-says-built-with-using-caffeine-ai-and-any-related-made-using-style-attribution-text-from-the-proposal-page-so-it-is-no-longer-visible-anywhere-in-the-ui",
+      "title": "Remove the bottommost footer attribution line that says “Built with … using caffeine.ai” (and any related “made using…” style attribution text) from the proposal page so it is no longer visible anywhere in the UI.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-rename-the-app-s-deployment-domain-identifier-to-thisisforyouanandika-wherever-this-is-configured-in-the-project-e-g-deployment-config-canister-app-name-and-any-domain-label-shown-in-build-deploy-outputs",
+      "title": "Rename the app’s deployment/domain identifier to “ThisIsForYouAnandika” wherever this is configured in the project (e.g., deployment config, canister/app name, and any domain label shown in build/deploy outputs).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-rename-the-app-s-deployment-domain-identifier-to-justforyouanandika-wherever-it-is-configured-in-the-project-including-any-app-canister-name-labels-deployment-config-and-any-domain-label-shown-in-build-deploy-outputs-replacing-the-previous-identifier-thisisforyouanandika-also-update-any-user-visible-page-title-that-currently-uses-thisisforyouanandika-to-justforyouanandika",
+      "title": "Rename the app’s deployment/domain identifier to “JustForYouAnandika” wherever it is configured in the project (including any app/canister name labels, deployment config, and any domain label shown in build/deploy outputs), replacing the previous identifier “ThisIsForYouAnandika”. Also update any user-visible page title that currently uses “ThisIsForYouAnandika” to “JustForYouAnandika”.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create proposal landing page addressed to Anantika with aesthetic dark/purplish love theme and hearts background.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add Yes/No call-to-action buttons for the proposal interaction.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement evasive 'No' button behavior (moves to random positions on click/tap) suitable for mobile screens.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Display a sequence of 4–5 custom flirty messages each time the user tries to click 'No'.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Ensure overall UI feels aesthetic and not cringy (minimal, modern typography, cohesive styling).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "On 'Yes' success state, trigger celebratory animation with confetti plus hearts falling from the top and from the sides.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Remove the bottommost footer/attribution line that says “made using…” (and related text).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Set deployment/domain identifier to “JustForYouAnandika”.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Aesthetic proposal landing page for Anantika with evasive “No” button and flirty message sequence",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "build_request",
+  "title": "Update deployment/domain identifier to JustForYouAnandika",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "text": "Rename the app’s deployment/domain identifier to “JustForYouAnandika” wherever it is configured in the project (including any app/canister name labels, deployment config, and any domain label shown in build/deploy outputs), replacing the previous identifier “ThisIsForYouAnandika”. Also update any user-visible page title that currently uses “ThisIsForYouAnandika” to “JustForYouAnandika”.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "With domain “JustForYouAnandika”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The HTML document title is “JustForYouAnandika” (e.g., frontend/index.html <title> reflects the new value).",
+        "No remaining occurrences of “ThisIsForYouAnandika” are present in deployment/domain identifier configuration or user-visible naming within the repository.",
+        "Build/deploy outputs (where the app/domain identifier is surfaced) show “JustForYouAnandika” instead of “ThisIsForYouAnandika”."
+      ]
+    }
+  ],
+  "constraints": [
+    "Backend must remain a single Motoko actor in backend/main.mo; only add migration.mo if state upgrades are required.",
+    "Do not edit files under frontend/src/components/ui or any other frontend immutablePaths; compose existing components instead of modifying read-only sources.",
+    "Use English for any user-facing text."
+  ],
+  "nonGoals": [
+    "Do not change the proposal page content, visuals, animations, or interaction behavior beyond renaming the deployment/domain identifier and related naming.",
+    "Do not add new backend features or persistence solely for this rename."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

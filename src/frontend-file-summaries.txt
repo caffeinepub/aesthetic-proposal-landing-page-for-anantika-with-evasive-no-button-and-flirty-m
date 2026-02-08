@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main app component that wraps the proposal page with ThemeProvider (forced dark mode), Toaster for notifications, and sets the document title to \"JustForYouAnandika\" on mount.",
+  "frontend/src/pages/ProposalPage.tsx": "Complete proposal page for Anandika featuring Yes/No buttons, evasive No button behavior, flirty message cycling, hearts background, acceptance modal, and celebration overlay with footer attribution removed.",
+  "frontend/src/components/HeartsBackground.tsx": "Background component rendering layered heart visuals including static background image, tiled pattern, floating animated hearts, and decorative corner stickers.",
+  "frontend/src/components/EvasiveNoButton.tsx": "Interactive button that moves to random positions within viewport bounds on hover/touch, triggering the flirty message callback while ensuring full visibility on all screen sizes.",
+  "frontend/src/components/AcceptanceModal.tsx": "Success modal dialog displayed when user clicks Yes, featuring animated hearts, sparkles, and romantic confirmation message with gradient styling.",
+  "frontend/src/components/FlirtyMessageBanner.tsx": "Animated banner card component that displays the current flirty message with heart icon and smooth fade-in animation.",
+  "frontend/src/index.css": "Global styles with custom OKLCH color system for dark purple/pink theme, floating heart animations, decorative sticker float keyframes, and celebration particle animations (top-fall, left-entry, right-entry) with reduced-motion support.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom font families (serif for title), maintaining all color tokens and animation utilities.",
+  "frontend/src/hooks/useQueries.ts": "Minimal placeholder file as no backend queries are required for this frontend-only proposal website.",
+  "frontend/src/hooks/usePrefersReducedMotion.ts": "Custom React hook that detects and monitors the user's prefers-reduced-motion media query preference, returning a boolean that updates when the preference changes.",
+  "frontend/src/components/CelebrationOverlay.tsx": "Celebration overlay component that renders confetti and heart particles with animations from top, left, and right edges; respects reduced-motion preferences and automatically cleans up after 3-6 seconds.",
+  "frontend/index.html": "HTML entry point with updated title \"JustForYouAnandika\" and standard viewport/charset configuration."
+}

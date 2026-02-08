@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no functions defined.",
+  "feature_evidence.json": "Feature evidence report describing a rename task and listing affected frontend files and components.",
+  "frontend-file-summaries.txt": "Text file containing prewritten summaries for various frontend source files.",
+  "frontend/index.css": "Tailwind base/styles defining OKLCH color variables and dark mode overrides.",
+  "frontend/index.html": "HTML entry point setting the page title to JustForYouAnandika and loading main.tsx.",
+  "frontend/src/App.tsx": "Main React app wrapper that forces dark mode and sets the document title to JustForYouAnandika.",
+  "frontend/src/components/AcceptanceModal.tsx": "Modal dialog shown on acceptance with animated hearts, sparkles, and styled romantic text.",
+  "frontend/src/components/CelebrationOverlay.tsx": "Generates animated confetti/heart particles with reduced-motion support and self‑cleanup.",
+  "frontend/src/components/EvasiveNoButton.tsx": "Button component that repositions itself randomly on hover/touch to evade clicks.",
+  "frontend/src/components/FlirtyMessageBanner.tsx": "Animated banner card displaying a flirty message with a pulsing heart icon.",
+  "frontend/src/components/HeartsBackground.tsx": "Renders layered heart backgrounds and creates floating heart elements on mount.",
+  "frontend/src/hooks/useActor.ts": "React hook creating an authenticated or anonymous IC actor and invalidating dependent queries on change.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and provider for managing Internet Identity login state using AuthClient, including loading, login, logout, and status flags.",
+  "frontend/src/hooks/usePrefersReducedMotion.ts": "React hook that returns true if the user prefers reduced motion via a media query listener.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file exporting nothing, indicating no backend queries are used.",
+  "frontend/src/index.css": "Tailwind base and utility layers with theme variables, dark mode settings, and custom animations for hearts and decorative effects.",
+  "frontend/src/main.tsx": "App entry point that mounts the React app with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/src/pages/ProposalPage.tsx": "Main proposal UI handling Yes/No interactions, flirty message cycling, acceptance modal, and celebration animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending colors, fonts, animations, and container settings with OKLCH-based theming.",
+  "project_state.json": "Project state metadata describing features, requirements, design notes, and current build status for the proposal website."
+}

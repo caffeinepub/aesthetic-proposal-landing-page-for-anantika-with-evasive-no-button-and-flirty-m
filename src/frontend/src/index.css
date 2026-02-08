@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1rem;
+        --background: 0.145 0 0;
+        --foreground: 0.985 0 0;
+        --card: 0.205 0.08 300;
+        --card-foreground: 0.985 0 0;
+        --popover: 0.205 0.08 300;
+        --popover-foreground: 0.985 0 0;
+        --primary: 0.65 0.25 320;
+        --primary-foreground: 0.985 0 0;
+        --secondary: 0.35 0.15 280;
+        --secondary-foreground: 0.985 0 0;
+        --muted: 0.35 0.08 290;
+        --muted-foreground: 0.75 0.05 300;
+        --accent: 0.45 0.18 310;
+        --accent-foreground: 0.985 0 0;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.45 0.12 300 / 30%;
+        --input: 0.45 0.12 300 / 20%;
+        --ring: 0.65 0.22 320;
+        --chart-1: 0.65 0.25 320;
+        --chart-2: 0.55 0.22 340;
+        --chart-3: 0.60 0.20 300;
+        --chart-4: 0.70 0.28 310;
+        --chart-5: 0.50 0.18 330;
+    }
+
+    .dark {
+        --background: 0.12 0.15 280;
+        --foreground: 0.95 0.05 300;
+        --card: 0.20 0.12 290;
+        --card-foreground: 0.95 0.05 300;
+        --popover: 0.18 0.12 285;
+        --popover-foreground: 0.95 0.05 300;
+        --primary: 0.70 0.25 320;
+        --primary-foreground: 0.98 0 0;
+        --secondary: 0.30 0.15 290;
+        --secondary-foreground: 0.95 0.05 300;
+        --muted: 0.28 0.10 285;
+        --muted-foreground: 0.70 0.08 295;
+        --accent: 0.40 0.18 305;
+        --accent-foreground: 0.95 0.05 300;
+        --destructive: 0.60 0.25 15;
+        --destructive-foreground: 0.98 0 0;
+        --border: 0.50 0.15 300 / 20%;
+        --input: 0.50 0.15 300 / 15%;
+        --ring: 0.65 0.22 315;
+        --chart-1: 0.65 0.25 320;
+        --chart-2: 0.55 0.22 340;
+        --chart-3: 0.60 0.20 300;
+        --chart-4: 0.70 0.28 310;
+        --chart-5: 0.50 0.18 330;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+@layer utilities {
+    /* Floating hearts animation */
+    .floating-heart {
+        position: absolute;
+        bottom: -50px;
+        animation: float-up linear infinite;
+        pointer-events: none;
+        user-select: none;
+    }
+
+    @keyframes float-up {
+        0% {
+            transform: translateY(0) rotate(0deg);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+        }
+        90% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-100vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    /* Decorative sticker animations */
+    @keyframes float-slow {
+        0%, 100% {
+            transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+            transform: translateY(-20px) rotate(5deg);
+        }
+    }
+
+    @keyframes float-slower {
+        0%, 100% {
+            transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+            transform: translateY(-15px) rotate(-5deg);
+        }
+    }
+
+    .animate-float-slow {
+        animation: float-slow 6s ease-in-out infinite;
+    }
+
+    .animate-float-slower {
+        animation: float-slower 8s ease-in-out infinite;
+    }
+
+    /* Celebration particle animations */
+    @keyframes celebration-fall-top {
+        0% {
+            transform: translateY(0) translateX(0) rotate(0deg) scale(0);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+            transform: translateY(10vh) translateX(0) rotate(180deg) scale(1);
+        }
+        100% {
+            transform: translateY(120vh) translateX(calc(var(--drift, 0) * 30vw)) rotate(720deg) scale(0.8);
+            opacity: 0;
+        }
+    }
+
+    @keyframes celebration-fall-left {
+        0% {
+            transform: translateX(0) translateY(0) rotate(0deg) scale(0);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+            transform: translateX(10vw) translateY(5vh) rotate(90deg) scale(1);
+        }
+        100% {
+            transform: translateX(100vw) translateY(80vh) rotate(540deg) scale(0.7);
+            opacity: 0;
+        }
+    }
+
+    @keyframes celebration-fall-right {
+        0% {
+            transform: translateX(0) translateY(0) rotate(0deg) scale(0);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+            transform: translateX(-10vw) translateY(5vh) rotate(-90deg) scale(1);
+        }
+        100% {
+            transform: translateX(-100vw) translateY(80vh) rotate(-540deg) scale(0.7);
+            opacity: 0;
+        }
+    }
+
+    @keyframes celebration-minimal {
+        0% {
+            transform: translateY(0) scale(0);
+            opacity: 0;
+        }
+        20% {
+            opacity: 1;
+            transform: translateY(10vh) scale(1);
+        }
+        100% {
+            transform: translateY(30vh) scale(0.8);
+            opacity: 0;
+        }
+    }
+
+    .celebration-particle-top {
+        animation: celebration-fall-top forwards;
+        --drift: calc(var(--random, 0.5) - 0.5);
+    }
+
+    .celebration-particle-left {
+        animation: celebration-fall-left forwards;
+    }
+
+    .celebration-particle-right {
+        animation: celebration-fall-right forwards;
+    }
+
+    .celebration-particle-minimal {
+        animation: celebration-minimal forwards;
+    }
+
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+        .celebration-particle-top,
+        .celebration-particle-left,
+        .celebration-particle-right {
+            animation: celebration-minimal forwards;
+        }
+        
+        .floating-heart {
+            animation: none;
+            opacity: 0.3;
+        }
+        
+        .animate-float-slow,
+        .animate-float-slower {
+            animation: none;
+        }
+    }
+}
